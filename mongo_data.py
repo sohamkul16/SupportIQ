@@ -2,7 +2,7 @@ from pymongo import MongoClient
 from sentence_transformers import SentenceTransformer
 
 
-uri = "mongodb+srv://sohamk_db_user:soham1612@training.wkx79nm.mongodb.net/?authSource=admin&retryWrites=true&w=majority"
+uri = ""
 
 client = MongoClient(uri)
 
