@@ -22,7 +22,7 @@ collection = db["Project"]
 embed_model = SentenceTransformer("all-MiniLM-L6-v2", device=device)
 
 # Gemini
-GEMINI_API_KEY = "AIzaSyDGs6pqI7yTyST3stkLmupxiqI_Nz7gu7U" 
+GEMINI_API_KEY = "" 
 client = genai.Client(api_key=GEMINI_API_KEY)
 
 # 📂 LOAD FAQ
